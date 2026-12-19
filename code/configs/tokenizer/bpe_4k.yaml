@@ -1,0 +1,4 @@
+vocab_size: 4096
+special_token: "<|endoftext|>"
+min_frequency: 2
+max_chars: 50000000

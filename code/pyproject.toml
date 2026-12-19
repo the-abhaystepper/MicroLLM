@@ -1,0 +1,20 @@
+[project]
+name = "microllm"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "numpy",
+    "pyyaml",
+    "safetensors",
+    "tokenizers",
+    "huggingface_hub",
+    "transformers",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["model*", "train*", "infer*", "eval*"]
